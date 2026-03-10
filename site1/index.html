@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Política de Privacidade</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background:#f4f6f9;
+margin:0;
+color:#333;
+}
+
+header{
+background:#2c3e50;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+.container{
+max-width:900px;
+margin:40px auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#2c3e50;
+border-left:5px solid #3498db;
+padding-left:10px;
+margin-top:30px;
+}
+
+p, ul{
+line-height:1.7;
+}
+
+.formulario{
+margin-top:40px;
+padding:25px;
+background:#f8f9fb;
+border-radius:8px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:8px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:15px;
+}
+
+.checkbox{
+display:flex;
+align-items:center;
+gap:8px;
+margin-bottom:15px;
+}
+
+button{
+background:#3498db;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+footer a{
+color:#3498db;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Política de Privacidade</h1>
+<p>Sistema de Eventos Online</p>
+</header>
+
+<div class="container">
+
+<h2>1. Introdução</h2>
+<p>
+Esta Política de Privacidade explica como coletamos e utilizamos os dados
+dos usuários da plataforma de eventos.
+</p>
+
+<h2>2. Dados Coletados</h2>
+<ul>
+<li>Nome</li>
+<li>Email</li>
+<li>Telefone</li>
+<li>CPF</li>
+<li>Endereço IP</li>
+<li>Cookies</li>
+</ul>
+
+<h2>3. Finalidade do Uso</h2>
+<ul>
+<li>Criar conta do usuário</li>
+<li>Processar compras</li>
+<li>Enviar informações sobre eventos</li>
+<li>Garantir segurança da plataforma</li>
+</ul>
+
+<h2>4. Compartilhamento de Dados</h2>
+<p>
+Os dados podem ser compartilhados com serviços de pagamento e parceiros
+necessários para o funcionamento do sistema.
+</p>
+
+<h2>5. Uso de Cookies</h2>
+<p>
+Utilizamos cookies para melhorar a experiência de navegação.
+</p>
+
+<h2>6. Armazenamento e Segurança</h2>
+<p>
+Os dados são armazenados em servidores protegidos contra acesso não autorizado.
+</p>
+
+<h2>7. Direitos do Usuário</h2>
+<ul>
+<li>Acessar seus dados</li>
+<li>Corrigir informações</li>
+<li>Solicitar exclusão</li>
+</ul>
+
+<h2>8. Contato</h2>
+<p>Email: privacidade@sistemaeventos.com</p>
+
+<div class="formulario">
+
+<h2>Mini Formulário</h2>
+
+<form onsubmit="return validarFormulario()" action="hide.html">
+
+<label>Nome</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<div class="checkbox">
+<input type="checkbox" id="politica">
+<label>Li e aceito a Política de Privacidade</label>
+</div>
+
+<button type="submit">Enviar</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Sistema de Eventos | 
+<a href="politica-de-privacidade.html">Política de Privacidade</a>
+</footer>
+
+<script>
+
+function validarFormulario(){
+
+let checkbox = document.getElementById("politica");
+
+if(!checkbox.checked){
+alert("Você precisa aceitar a Política de Privacidade.");
+return false;
+}
+
+return true;
+
+}
+
+</script>
+
+</body>
+</html>
